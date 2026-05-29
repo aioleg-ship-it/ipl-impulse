@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b16"/>
+      <stop offset="0.56" stop-color="#203d31"/>
+      <stop offset="1" stop-color="#111111"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .platform { font: 800 42px Arial, sans-serif; fill: #111; }
+      .account { font: 800 54px Arial, sans-serif; fill: #f8fff1; }
+      .metric { font: 700 30px Arial, sans-serif; fill: #c9ff37; }
+      .body { font: 700 34px Arial, sans-serif; fill: #f8fff1; }
+      .note { font: 700 27px Arial, sans-serif; fill: #cbd8ce; }
+      .small { font: 700 22px Arial, sans-serif; fill: #0d2118; }
+    </style>
+  </defs>
+  <rect width="1080" height="1350" rx="64" fill="url(#bg)"/>
+  <circle cx="930" cy="150" r="180" fill="#ff6a2a" opacity="0.22"/>
+  <rect x="58" y="58" width="964" height="1234" rx="54" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.22)" filter="url(#shadow)"/>
+  <rect x="72" y="80" width="330" height="78" rx="39" fill="#ff6a2a"/>
+  <text x="108" y="132" class="platform">Reddit: народные треды и слухи</text>
+  <text x="72" y="226" class="account">r/csk</text>
+  <text x="72" y="266" class="body">CSK-фанаты спорят, выйдет ли Dhoni и</text>
+<text x="72" y="304" class="body">действительно ли это последний Chepauk-момент.</text>
+  <rect x="72" y="1020" width="936" height="156" rx="34" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="108" y="1082" class="metric">thread signal</text>
+  <text x="108" y="1134" class="note">Визуальная карточка источника: брать как сигнал обсуждения,</text>
+  <text x="108" y="1174" class="note">а не как готовый рекламный layout.</text>
+  <rect x="72" y="1214" width="376" height="64" rx="32" fill="#c9ff37"/>
+  <text x="108" y="1256" class="small">source-card / cross-platform</text>
+</svg>

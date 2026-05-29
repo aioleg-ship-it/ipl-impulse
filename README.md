@@ -1,0 +1,3 @@
+# IPL Impulse
+
+Static GitHub Pages export with report dates: 2026-05-15, 2026-05-16, 2026-05-18, 2026-05-19, 2026-05-20, 2026-05-21, 2026-05-22, 2026-05-25.
